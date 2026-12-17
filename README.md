@@ -1,4 +1,4 @@
-## Hi there
+## Hello World
 I am a computer enginearing student at IUE.
 
 Programming Languages: Java,C,SQL,Python
